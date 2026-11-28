@@ -46,7 +46,7 @@ Each participant and each conversation are associated to a series of metadata, t
 Metadata is to be interpreted as follows:
 
 1. Participants metadata:
-	- `code`: unique anonymized 5-char identifier for each participant. Unidentified or occasional participants are not given an individual code: they are transcribed with a placeholder made only of question marks, which has a row in this table with all other fields set to `_`. Within a conversation, placeholders are assigned in order of first appearance: `??` for the first unidentified speaker (and the only one, in most conversations), then `???`, `????`, and so on. The same placeholder in different conversations does not refer to the same person.
+	- `code`: unique anonymized 5-char identifier for each participant. Unidentified or occasional participants are not given an individual code: they are transcribed with a placeholder made only of question marks, which has a row in this table with all other fields set to `N/A` (not available), the value used for any missing metadata. Within a conversation, placeholders are assigned in order of first appearance: `??` for the first unidentified speaker (and the only one, in most conversations), then `???`, `????`, and so on. The same placeholder in different conversations does not refer to the same person.
 	- `gender`: either `M` for masculine or `F` for feminine
 	- `age-range`: 5 years range including the participant's age.
 	- `birth-region`: Italian region[^1] where the participant was born. If outside Italy, the label `estero` is used.
@@ -64,11 +64,11 @@ Metadata is to be interpreted as follows:
    - `year`: year of collection
    - `collection-point`: two-letter code of the collection area
    - `collection-region`: italian region where the collection point is located
-   - `macro-region`: either `NORTH`, `CENTRE` or `SOUTH`
+   - `macro-region`: either `north`, `centre` or `south`
    - Additionally, the [`metadata/conversations.tsv`](metadata/conversations.tsv) also contains a `participants` field that recaps the codes of the participants to that conversation
 
 [^1]: `abruzzo`, `basilicata`, `calabria`, `campania`, `emilia-romagna`, `friuli-venezia-giulia`, `lazio`, `liguria`, `lombardia`, `marche`, `molise`, `piemonte`, `puglia`, `sardegna`, `sicilia`, `toscana`, `trentino-alto-adige`, `umbria`, `valle-d-aosta`, `veneto`
-[^3]: `elementary-school`, `liceo-diploma`, `middle-school`, `phd`,  `technical-vocational-diploma`, `university-degree`, `university-degree-ongoing`
+[^3]: `primary-school`, `liceo-diploma`, `middle-school`, `phd`,  `technical-vocational-diploma`, `university-degree`, `university-degree-ongoing`, `foreign-diploma` (degree obtained abroad)
 
 ## Verticalized content
 
