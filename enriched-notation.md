@@ -10,7 +10,7 @@
 | =        | prosodically linked tokens             | No gap or pause between two tokens                                                                                                                  |
 | (.)      | short pause                            | Brief interval, usually between 0.08 and 0.2 seconds                                                                                                |
 | TEXT     | higher volume                          | Indicates that words are pronounced louder than surrounding speech                                                                                  |
-| TEX~     | interrupted token                      | A final `~` indicated that the token is cut off, usually indicates a false start                                                                    |
+| TEX~, ~TEX | interrupted / continued token        | A final `~` indicates that the token is cut off (usually a false start); a leading `~` marks the resumption of an interrupted word (`abi~ (.) ~tuato`), which joins into `form` on the first token (`Interrupted=Yes`) while the continuation gets `form=_` and `Continues=<token_id>` |
 | °TEXT°   | lower volume                           | Stretches of text surrounded by degree (`°`) signs indicate that the tokens are pronounced quieter than surrounding speech                          |
 | >TEXT<   | faster paced span                      | Stretches of text surrounded by inwards pointing arrows (`>...<`) indicate that the pace of the speech has quickened                                |
 | \<TEXT\> | slower paced span                      | Stretches of text surrounded by outwards pointing arrows (`<...>`) indicate that the pace of the speech has slowed down                             |
